@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#12674A">
 <meta name="robots" content="noindex,nofollow">
 <title>Xác nhận thuê xe · An Việt Móng Cái</title>
-<!-- Trang ký điện tử Điều kiện thuê xe · v2.11 · 30/11/2026 (phiên 6/6 · QĐ-D454 a: thêm 日本語 / 한국어 — toàn văn song ngữ JA+VI / KO+VI, phụ lục điều chỉnh, ảnh xe, giao diện; link «&nn=ja|ko» theo quốc tịch, khách đổi tay được; thẻ Hướng dẫn JA/KO chưa có → hiện EN + VI)
+<!-- Trang ký điện tử Điều kiện thuê xe · v2.12 · 30/11/2026: thẻ Hướng dẫn v31 JA/KO (ảnh qd/HUONG_DAN_v31_JA|KO.jpg); HĐ v33 cũ vẫn Quy định v30 EN + VI.
+     v2.11 · 30/11/2026 (phiên 6/6 · QĐ-D454 a: thêm 日本語 / 한국어 — toàn văn song ngữ JA+VI / KO+VI, phụ lục điều chỉnh, ảnh xe, giao diện; link «&nn=ja|ko» theo quốc tịch, khách đổi tay được; thẻ Hướng dẫn JA/KO chưa có → hiện EN + VI)
      v2.10 · 26/11/2026 (phiên 5/6 · QĐ-D452 b: khối Bên B hiện «Số định danh cá nhân» + «Nơi sinh» khi phiếu có — hộ chiếu VN, HĐ v36, máy chủ zz_v93; không có thì không hiện dòng) · v2.9 · 25/11/2026 (phiên 4/6 · QĐ-D451 a: khối «Ảnh tình trạng xe lúc giao» trước phần xác nhận + ký — ảnh nhỏ tải sau khi trang hiện, chạm phóng to, lấy qua cổng {ky:"anh"} bằng mã phiếu; phụ lục đổi xe hiện ảnh xe mới; máy chủ zz_v92) · v2.8 · 24/11/2026 (đợt 6 · QĐ-D447 b: màn «Đã xác nhận» thêm nút sang trang hỗ trợ /ho-tro/ — mang số HĐ + ngôn ngữ; nội dung ký không đổi) · v2.7 · 10/11/2026 (QĐ-D347 a: thêm nhánh PHỤ LỤC ĐIỀU CHỈNH — máy chủ zz_v75 trả «pldc» thì hiện phụ lục, 2 ô xác nhận + ký tay; luồng hợp đồng gốc không đổi) · v2.6 · 07/11/2026 (QĐ-D317 a: chuyển sang anviet-mongcai.github.io/ky/ — tách khỏi đường dẫn app QLVH; nội dung không đổi) · v2.5 · 03/11/2026 (QĐ-D307: phải mở toàn văn mới tick được ô 1) · v2.4 (thiết bị thật) · v2.3 · 30/10/2026 · máy chủ zz_v67 + zz_v68
      v2.3: điều khoản v34 → thẻ «Hướng dẫn sử dụng xe v31» (QĐ-D303 a: tóm tắt, không thêm nghĩa vụ — ảnh qd/HUONG_DAN_v31_*.jpg),
            dòng định vị «chỉ xác định vị trí, không nghe, không ghi âm» (QĐ-D302 a); điều khoản v33 → thẻ QUY ĐỊNH v30 như v2.2.
@@ -501,7 +502,7 @@
   /* ── thẻ đi kèm: điều khoản v34 → Hướng dẫn v31, v33 → Quy định v30; ngôn ngữ đã chọn trước, rồi bản Tiếng Việt ── */
   function anhQD(dk) {
     var moi = la34(dk);
-    var QD_CO = ['vi', 'en', 'zh'];                           // v2.11: ảnh thẻ JA/KO chưa có (phần 2) → EN + VI
+    var QD_CO = moi ? ['vi', 'en', 'zh', 'ja', 'ko'] : ['vi', 'en', 'zh'];   // v2.12: Hướng dẫn v31 có JA/KO; Quy định v30 (HĐ v33 cũ) vẫn EN + VI
     return (NN === 'vi' ? ['vi'] : [QD_CO.indexOf(NN) >= 0 ? NN : 'en', 'vi']).map(function (k) {
       var ten = (moi ? 'HUONG_DAN_v31_' : 'QUY_DINH_v30_') + k.toUpperCase() + '.jpg', src = 'qd/' + ten;
       return '<img loading="lazy" src="' + src + '" alt="' + e(moi ? T[k].qdTieuDe_34 : T[k].qdTieuDe) + '">' +
