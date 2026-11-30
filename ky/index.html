@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#12674A">
 <meta name="robots" content="noindex,nofollow">
 <title>Xác nhận thuê xe · An Việt Móng Cái</title>
-<!-- Trang ký điện tử Điều kiện thuê xe · v2.10 · 26/11/2026 (phiên 5/6 · QĐ-D452 b: khối Bên B hiện «Số định danh cá nhân» + «Nơi sinh» khi phiếu có — hộ chiếu VN, HĐ v36, máy chủ zz_v93; không có thì không hiện dòng) · v2.9 · 25/11/2026 (phiên 4/6 · QĐ-D451 a: khối «Ảnh tình trạng xe lúc giao» trước phần xác nhận + ký — ảnh nhỏ tải sau khi trang hiện, chạm phóng to, lấy qua cổng {ky:"anh"} bằng mã phiếu; phụ lục đổi xe hiện ảnh xe mới; máy chủ zz_v92) · v2.8 · 24/11/2026 (đợt 6 · QĐ-D447 b: màn «Đã xác nhận» thêm nút sang trang hỗ trợ /ho-tro/ — mang số HĐ + ngôn ngữ; nội dung ký không đổi) · v2.7 · 10/11/2026 (QĐ-D347 a: thêm nhánh PHỤ LỤC ĐIỀU CHỈNH — máy chủ zz_v75 trả «pldc» thì hiện phụ lục, 2 ô xác nhận + ký tay; luồng hợp đồng gốc không đổi) · v2.6 · 07/11/2026 (QĐ-D317 a: chuyển sang anviet-mongcai.github.io/ky/ — tách khỏi đường dẫn app QLVH; nội dung không đổi) · v2.5 · 03/11/2026 (QĐ-D307: phải mở toàn văn mới tick được ô 1) · v2.4 (thiết bị thật) · v2.3 · 30/10/2026 · máy chủ zz_v67 + zz_v68
+<!-- Trang ký điện tử Điều kiện thuê xe · v2.11 · 30/11/2026 (phiên 6/6 · QĐ-D454 a: thêm 日本語 / 한국어 — toàn văn song ngữ JA+VI / KO+VI, phụ lục điều chỉnh, ảnh xe, giao diện; link «&nn=ja|ko» theo quốc tịch, khách đổi tay được; thẻ Hướng dẫn JA/KO chưa có → hiện EN + VI)
+     v2.10 · 26/11/2026 (phiên 5/6 · QĐ-D452 b: khối Bên B hiện «Số định danh cá nhân» + «Nơi sinh» khi phiếu có — hộ chiếu VN, HĐ v36, máy chủ zz_v93; không có thì không hiện dòng) · v2.9 · 25/11/2026 (phiên 4/6 · QĐ-D451 a: khối «Ảnh tình trạng xe lúc giao» trước phần xác nhận + ký — ảnh nhỏ tải sau khi trang hiện, chạm phóng to, lấy qua cổng {ky:"anh"} bằng mã phiếu; phụ lục đổi xe hiện ảnh xe mới; máy chủ zz_v92) · v2.8 · 24/11/2026 (đợt 6 · QĐ-D447 b: màn «Đã xác nhận» thêm nút sang trang hỗ trợ /ho-tro/ — mang số HĐ + ngôn ngữ; nội dung ký không đổi) · v2.7 · 10/11/2026 (QĐ-D347 a: thêm nhánh PHỤ LỤC ĐIỀU CHỈNH — máy chủ zz_v75 trả «pldc» thì hiện phụ lục, 2 ô xác nhận + ký tay; luồng hợp đồng gốc không đổi) · v2.6 · 07/11/2026 (QĐ-D317 a: chuyển sang anviet-mongcai.github.io/ky/ — tách khỏi đường dẫn app QLVH; nội dung không đổi) · v2.5 · 03/11/2026 (QĐ-D307: phải mở toàn văn mới tick được ô 1) · v2.4 (thiết bị thật) · v2.3 · 30/10/2026 · máy chủ zz_v67 + zz_v68
      v2.3: điều khoản v34 → thẻ «Hướng dẫn sử dụng xe v31» (QĐ-D303 a: tóm tắt, không thêm nghĩa vụ — ảnh qd/HUONG_DAN_v31_*.jpg),
            dòng định vị «chỉ xác định vị trí, không nghe, không ghi âm» (QĐ-D302 a); điều khoản v33 → thẻ QUY ĐỊNH v30 như v2.2.
      v2.2: máy chủ gửi điều khoản v34 (sau ngày hiệu lực — QĐ-D299) → ô dữ liệu «đã được thông báo» (QĐ-D296), câu ngôn ngữ
@@ -99,7 +100,7 @@
 <body>
 <div class="hop">
   <header><b>An Việt · Móng Cái</b>
-    <div class="nn"><button data-nn="vi">VI</button><button data-nn="en">EN</button><button data-nn="zh">中文</button></div>
+    <div class="nn"><button data-nn="vi">VI</button><button data-nn="en">EN</button><button data-nn="zh">中文</button><button data-nn="ja">日本語</button><button data-nn="ko">한국어</button></div>
   </header>
   <div id="noiDung"><div class="the mo" id="tai">…</div></div>
 </div>
@@ -260,11 +261,116 @@
       loiMA: '链接无效。', loiHET: '此码已过期。', loiHUY: '此码已被新码取代。',
       loiChung: '请车主在应用中重新生成，或致电 ' + HOTLINE + '。', loiMang: '无法加载——请检查网络（Wi-Fi）后刷新。', thuLai: '重试',
       saoChep: '已复制微信号'
+    },
+    ja: {
+      tai: '賃貸申込書を読み込み中…', tieuDe: 'レンタルの確認', hd: '契約', benA: '貸主', benB: '借主',
+      nhan: '受取', tra: '返却期限', tienThue: '賃料', coc: '保証金', pin: '引渡し時の残量', goi: 'プラン',
+      quaGio: '超過料金', sac: '充電器付き', co: 'あり', khong: 'なし', tong: '合計',
+      ben2: '当事者情報', benA2: '甲 — 貸主', benB2: '乙 — 借主',
+      ongBa: '氏名', giayTo: '身分証明書／パスポート', capNgay: '発行日', taiCQ: '発行機関',
+      thuongTru: '常住所', sdt: '連絡先電話番号', quocTich: '国籍', luuTru: 'ベトナムでの滞在先', soDdcn: '個人識別番号', noiSinh: '出生地',
+      xeGio: '賃貸車両と時間', giaoTra: '引渡し／返却場所', diaHen: '貸主が指定する場所',
+      bb: '必ず守る6つのルール',
+      bbDs: ['Móng Cái 1、2、3坊の区域内でのみ走行 — 区域外は事前にメッセージで貸主の承認が必要。',
+             '残量15% → すぐに貸主に連絡。10%未満 → 走行継続禁止、違約金 200,000 / 500,000 / 800,000ドン。',
+             '冠水した道路（深さを問わない）、砂地、海岸、未舗装路、凹凸の激しい道路は走行禁止。',
+             '賃貸期間中、各車両にGPS追跡装置を搭載。',
+             '賃貸期間中に発生し、返却後45日以内に判明した交通違反の罰金は借主の負担。',
+             '貸主のメッセージによる承認なく、他人に車両を渡さないこと。'],
+      xemQD: '車両使用規定カードを見る', anQD: '規定カードを閉じる',
+      qdTieuDe: '車両使用規定 v30', qdGhi: '契約の不可分の一部 — 走行中に確認できるよう保存してください。', luuQD: '規定画像を保存',
+      xemQD_34: '車両使用ガイドカードを見る', anQD_34: 'ガイドカードを閉じる', qdTieuDe_34: '車両使用ガイド v31',
+      qdGhi_34: '遵守しやすいよう契約を要約したもので、義務を追加しません — 走行中に確認できるよう保存してください。', luuQD_34: 'ガイド画像を保存',
+      bbDs_34: ['Móng Cái 1、2、3坊の区域内でのみ走行 — 区域外は事前にメッセージで貸主の承認が必要。',
+             '残量15% → すぐに貸主に連絡。10%未満 → 走行継続禁止、違約金 200,000 / 500,000 / 800,000ドン。',
+             '冠水した道路（深さを問わない）、砂地、海岸、未舗装路、凹凸の激しい道路は走行禁止。',
+             '各車両にGPS追跡装置を搭載 — 車両の位置特定のみに使用し、盗聴・録音はしません。',
+             '賃貸期間中に発生し、返却後45日以内に判明した交通違反の罰金は借主の負担。',
+             '貸主のメッセージによる承認なく、他人に車両を渡さないこと。'],
+      docToanVan: '賃貸条件の全文を読む', anToanVan: '全文を閉じる',
+      ghiNgonNgu: '日本語訳を読み込めませんでした — 以下はベトナム語の全文です。ベトナム語版が正本です。',
+      ghiSongNgu: '各段落：ベトナム語の後に日本語訳。ベトナム語版が正本です（第8条、第9条）。',
+      ghiNgonNgu_34: '日本語訳を読み込めませんでした — 以下は英語の要約とベトナム語の全文です。各版が異なる場合、あなた（乙）により有利な版が優先されます（第8条）。',
+      ghiSongNgu_34: '各段落：ベトナム語の後に日本語訳。各版が異なる場合、あなた（乙）により有利な版が優先されます（第8条、第9条）。',
+      xn: '確認',
+      o1: '<b>賃貸条件 {ban}</b>（第1〜9条及びB部の確認事項 (a)〜(h)）を読み、同意します。',
+      o2: '第8条に基づく私の個人データ — <b>センシティブなデータ</b>（身分証明書の画像及び車両の<b>GPS位置</b>）を含む — の処理に同意します。',
+      o2_34: '第8条に基づき契約を履行するため、私の個人データ — <b>センシティブなデータ</b>（身分証明書の画像及び車両の<b>GPS位置</b>）を含む — が処理されることについて通知を受けたことを確認します。',
+      o3: '車両を確認しました：<b>状態、バッテリー残量、付属品</b>はこの申込書のとおりです。',
+      lienHe: 'あなたの連絡先', lienHeGoi: '番号／ID',
+      kenh: ['Zalo', 'WhatsApp', 'WeChat', '電話'],
+      sdtSan: '引渡し時に登録済み', doiSo: '別の番号を使う', dungSoCu: '登録済みの番号を使う',
+      kyTen: '署名', ckA: '甲の署名', ckAGhi: '甲のシステムにより事前に付与', ckB: '乙の署名 — 枠内に指で署名してください',
+      kyGoi: 'ここに指で署名', kyLai: '書き直す',
+      nut: 'レンタルを確定する', dangGui: '記録中…',
+      thieuO: '3つの欄すべてにチェックしてください。', canMo: '先に上の「賃貸条件の全文を読む」をタップしてください — その後にこの欄をチェックできます。', thieuSdt: '連絡先番号を入力してください（8桁以上）。', thieuKy: '署名が短すぎます — もう一度署名してください。',
+      matMang: '送信できませんでした — 接続を確認してもう一度タップしてください。署名とチェックはそのまま残ります。',
+      xong: '確定しました', xongMo: '契約 {hd} は {luc} に締結されました。', taiPdf: '契約書をダウンロード（PDF）', hoTro: '🛟 レンタル中のサポート — トラブル報告、ガイド、連絡先',
+      pdfKem: 'PDFには、日越対訳の契約書、双方の署名、賃貸条件の全文及び車両使用規定の付属書が含まれます。',
+      pdfKem_34: 'PDFには、日越対訳の契約書、双方の署名、賃貸条件の全文及び車両使用ガイドの付属書が含まれます。',
+      nhan2: '貸主に連絡', nhac: ['残量15% → ' + HOTLINE + ' に連絡', '10%未満 → 停車して貸主を待つ', '{tra} までに返却'],
+      loiMA: 'リンクが無効です。', loiHET: 'このコードは期限切れです。', loiHUY: 'このコードは新しいコードに置き換えられました。',
+      loiChung: '貸主に新しいコードの作成を依頼するか、' + HOTLINE + ' に電話してください。', loiMang: '読み込めません — 接続（Wi-Fi）を確認して再読み込みしてください。', thuLai: '再試行',
+      saoChep: 'WeChat IDをコピーしました'
+    },
+    ko: {
+      tai: '임대 신청서를 불러오는 중…', tieuDe: '임대 확인', hd: '계약', benA: '임대인', benB: '임차인',
+      nhan: '인수', tra: '반납 기한', tienThue: '임대료', coc: '보증금', pin: '인도 시 잔량', goi: '패키지',
+      quaGio: '시간 초과 요금', sac: '충전기 포함', co: '있음', khong: '없음', tong: '합계',
+      ben2: '당사자 정보', benA2: '갑 — 임대인', benB2: '을 — 임차인',
+      ongBa: '성명', giayTo: '신분증 / 여권', capNgay: '발급일', taiCQ: '발급 기관',
+      thuongTru: '상주지', sdt: '연락처', quocTich: '국적', luuTru: '베트남 내 숙소', soDdcn: '개인식별번호', noiSinh: '출생지',
+      xeGio: '임대 차량과 시간', giaoTra: '인도 / 반납 장소', diaHen: '임대인이 지정하는 장소',
+      bb: '꼭 지켜야 할 6가지',
+      bbDs: ['Móng Cái 1, 2, 3동 구역 안에서만 주행 — 구역 밖은 사전에 메시지로 임대인의 동의를 받아야 합니다.',
+             '잔량 15% → 즉시 임대인에게 연락. 10% 미만 → 주행 계속 금지, 위약금 200,000 / 500,000 / 800,000동.',
+             '침수된 도로(깊이 불문), 모래밭, 해변, 비포장도로, 울퉁불퉁한 도로 주행 금지.',
+             '임대 기간 중 모든 차량에 GPS 위치추적기 장착.',
+             '임대 기간 중 발생하여 반납 후 45일 이내에 확인된 교통 위반 과태료는 임차인 부담.',
+             '임대인의 메시지 동의 없이 다른 사람에게 차량을 넘기지 마십시오.'],
+      xemQD: '차량 사용 규정 카드 보기', anQD: '규정 카드 닫기',
+      qdTieuDe: '차량 사용 규정 v30', qdGhi: '계약의 불가분의 일부 — 주행 중 확인할 수 있도록 저장하세요.', luuQD: '규정 이미지 저장',
+      xemQD_34: '차량 사용 안내서 카드 보기', anQD_34: '안내서 카드 닫기', qdTieuDe_34: '차량 사용 안내서 v31',
+      qdGhi_34: '이행을 돕기 위해 계약을 요약한 것으로 의무를 추가하지 않습니다 — 주행 중 확인할 수 있도록 저장하세요.', luuQD_34: '안내서 이미지 저장',
+      bbDs_34: ['Móng Cái 1, 2, 3동 구역 안에서만 주행 — 구역 밖은 사전에 메시지로 임대인의 동의를 받아야 합니다.',
+             '잔량 15% → 즉시 임대인에게 연락. 10% 미만 → 주행 계속 금지, 위약금 200,000 / 500,000 / 800,000동.',
+             '침수된 도로(깊이 불문), 모래밭, 해변, 비포장도로, 울퉁불퉁한 도로 주행 금지.',
+             '모든 차량에 GPS 위치추적기 장착 — 차량 위치 확인에만 사용하며 도청·녹음하지 않습니다.',
+             '임대 기간 중 발생하여 반납 후 45일 이내에 확인된 교통 위반 과태료는 임차인 부담.',
+             '임대인의 메시지 동의 없이 다른 사람에게 차량을 넘기지 마십시오.'],
+      docToanVan: '임대 조건 전문 읽기', anToanVan: '전문 닫기',
+      ghiNgonNgu: '한국어 번역을 불러오지 못했습니다 — 아래는 베트남어 전문입니다. 베트남어본이 원본입니다.',
+      ghiSongNgu: '각 단락: 베트남어 다음에 한국어 번역. 베트남어본이 원본입니다(제8조, 제9조).',
+      ghiNgonNgu_34: '한국어 번역을 불러오지 못했습니다 — 아래는 영어 요약과 베트남어 전문입니다. 판본 간 차이가 있으면 귀하(을)에게 더 유리한 판이 우선합니다(제8조).',
+      ghiSongNgu_34: '각 단락: 베트남어 다음에 한국어 번역. 판본 간 차이가 있으면 귀하(을)에게 더 유리한 판이 우선합니다(제8조, 제9조).',
+      xn: '확인',
+      o1: '<b>임대 조건 {ban}</b>(제1~9조 및 B부의 확인 사항 (a)~(h))을 읽었으며 이에 동의합니다.',
+      o2: '제8조에 따른 본인의 개인정보 — <b>민감한 정보</b>(신분증 이미지 및 차량의 <b>GPS 위치</b>) 포함 — 처리에 동의합니다.',
+      o2_34: '제8조에 따라 계약을 이행하기 위해 본인의 개인정보 — <b>민감한 정보</b>(신분증 이미지 및 차량의 <b>GPS 위치</b>) 포함 — 가 처리된다는 것을 통지받았음을 확인합니다.',
+      o3: '차량을 확인했습니다: <b>상태, 배터리 잔량, 부속품</b>이 이 신청서와 일치합니다.',
+      lienHe: '귀하의 연락처', lienHeGoi: '번호 / ID',
+      kenh: ['Zalo', 'WhatsApp', 'WeChat', '전화'],
+      sdtSan: '인도 시 등록됨', doiSo: '다른 번호 사용', dungSoCu: '등록된 번호 사용',
+      kyTen: '서명', ckA: '갑의 서명', ckAGhi: '갑의 시스템이 미리 부여', ckB: '을의 서명 — 상자 안에 손가락으로 서명하세요',
+      kyGoi: '여기에 손가락으로 서명', kyLai: '다시 쓰기',
+      nut: '임대 확정', dangGui: '기록 중…',
+      thieuO: '3개 항목에 모두 체크하세요.', canMo: '먼저 위의 「임대 조건 전문 읽기」를 누르세요 — 그 후에 이 항목을 체크할 수 있습니다.', thieuSdt: '연락처를 입력하세요(8자리 이상).', thieuKy: '서명이 너무 짧습니다 — 다시 서명하세요.',
+      matMang: '전송하지 못했습니다 — 연결을 확인하고 다시 누르세요. 서명과 체크는 그대로 유지됩니다.',
+      xong: '확정되었습니다', xongMo: '계약 {hd}이(가) {luc}에 체결되었습니다.', taiPdf: '계약서 다운로드(PDF)', hoTro: '🛟 임대 중 도움 — 문제 신고, 안내, 연락처',
+      pdfKem: 'PDF에는 한·베 대역 계약서, 양측 서명, 임대 조건 전문 및 차량 사용 규정 부속서가 포함됩니다.',
+      pdfKem_34: 'PDF에는 한·베 대역 계약서, 양측 서명, 임대 조건 전문 및 차량 사용 안내서 부속서가 포함됩니다.',
+      nhan2: '임대인에게 연락', nhac: ['잔량 15% → ' + HOTLINE + ' 로 연락', '10% 미만 → 정차 후 임대인 대기', '{tra}까지 반납'],
+      loiMA: '유효하지 않은 링크입니다.', loiHET: '이 코드는 만료되었습니다.', loiHUY: '이 코드는 새 코드로 대체되었습니다.',
+      loiChung: '임대인에게 새 코드를 요청하거나 ' + HOTLINE + ' 로 전화하세요.', loiMang: '불러올 수 없습니다 — 연결(Wi-Fi)을 확인하고 새로고침하세요.', thuLai: '다시 시도',
+      saoChep: 'WeChat ID가 복사되었습니다'
     }
   };
 
   var tham = new URLSearchParams(location.search), MA = (tham.get('t') || '').trim();
-  var NN = (function () { var l = (navigator.language || 'vi').toLowerCase(); return l.indexOf('zh') === 0 ? 'zh' : l.indexOf('vi') === 0 ? 'vi' : 'en'; })();
+  /* v2.11 · 30/11/2026 · QĐ-D454 a: thêm 日本語 / 한국어. Thứ tự chọn: tham số «nn» trong link (máy chủ gắn theo quốc tịch) →
+     gợi ý quốc tịch từ máy chủ (nn_goi) → ngôn ngữ máy → EN. Khách đổi tay bằng nút trên đầu trang. */
+  var NN_DS = ['vi', 'en', 'zh', 'ja', 'ko'], NN_THAM = (tham.get('nn') || '').toLowerCase(), NN_TAY = false;
+  var NN = NN_DS.indexOf(NN_THAM) >= 0 ? NN_THAM : (function () { var l = (navigator.language || 'vi').toLowerCase(); return l.indexOf('zh') === 0 ? 'zh' : l.indexOf('vi') === 0 ? 'vi' : l.indexOf('ja') === 0 ? 'ja' : l.indexOf('ko') === 0 ? 'ko' : 'en'; })();
   var DL = null, KQ = null, DA_DOC = false, KENH = 0, DOI_SO = false;
   /* v2.4 03/11/2026: Chrome/Samsung rút gọn userAgent thành «Android 10; K» cố định → ghi thêm dòng máy + bản Android thật (Client Hints) */
   var UA = navigator.userAgent;
@@ -288,9 +394,19 @@
   function L(k) { return NN === 'vi' ? T.vi[k] : T.vi[k] + ' / ' + T[NN][k]; }
 
   document.querySelectorAll('.nn button').forEach(function (b) {
-    b.onclick = function () { NN = b.getAttribute('data-nn'); ve(); };
+    b.onclick = function () { NN = b.getAttribute('data-nn'); NN_TAY = true; ve(); taiDich(); };
   });
 
+  /** v2.11: ja/ko — điều khoản đang hiện chưa có bản dịch thì xin lại (máy chủ ghép bản dịch, mã băm điều khoản không đổi). */
+  var DICH_DANG = false;
+  function taiDich() {
+    if (['ja', 'ko'].indexOf(NN) < 0 || DICH_DANG || !DL || !DL.dk || !DL.dk.dich || DL.dk.dich[NN] || DL.jako === 0) return;
+    DICH_DANG = true;
+    goi({ ky: 'xem', t: MA, nn: NN }).then(function (r) {
+      DICH_DANG = false;
+      if (r && r.ok && r.dk && r.dk.dich && DL && DL.dk) { DL.dk.dich = r.dk.dich; ve(); }
+    }, function () { DICH_DANG = false; });
+  }
   function goi(body) {
     return fetch(CONG, { method: 'POST', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
@@ -300,16 +416,17 @@
   function tai() {
     if (!/^[0-9a-f]{40}$/.test(MA)) { DL = { loi: 'MA' }; return ve(); }
     DL = null; ve();
-    goi({ ky: 'xem', t: MA }).then(function (r) {
+    goi(['ja', 'ko'].indexOf(NN) >= 0 ? { ky: 'xem', t: MA, nn: NN } : { ky: 'xem', t: MA }).then(function (r) {
       if (!r.ok) { DL = { loi: r.ma_loi || 'MA' }; return ve(); }
+      if (r.nn_goi && !NN_THAM && !NN_TAY && NN_DS.indexOf(r.nn_goi) >= 0) NN = r.nn_goi;
       if (r.da_ky) { KQ = r; DL = r.pldc ? { pldc: r.pldc } : { phieu: r.phieu }; return ve(); }
-      DL = r; ve();
+      DL = r; ve(); taiDich();
     }, function () { DL = { loi: 'MANG' }; ve(); });
   }
 
   /* ── vẽ trang theo trạng thái ── */
   function ve() {
-    document.documentElement.lang = NN === 'zh' ? 'zh-CN' : NN;
+    document.documentElement.lang = NN === 'zh' ? 'zh-CN' : NN;   // ja · ko giữ nguyên mã
     document.querySelectorAll('.nn button').forEach(function (b) { b.className = b.getAttribute('data-nn') === NN ? 'chon' : ''; });
     var nd = $('noiDung');
     if (!DL) { nd.innerHTML = '<div class="the mo">' + t('tai') + '</div>'; return; }
@@ -384,7 +501,8 @@
   /* ── thẻ đi kèm: điều khoản v34 → Hướng dẫn v31, v33 → Quy định v30; ngôn ngữ đã chọn trước, rồi bản Tiếng Việt ── */
   function anhQD(dk) {
     var moi = la34(dk);
-    return (NN === 'vi' ? ['vi'] : [NN, 'vi']).map(function (k) {
+    var QD_CO = ['vi', 'en', 'zh'];                           // v2.11: ảnh thẻ JA/KO chưa có (phần 2) → EN + VI
+    return (NN === 'vi' ? ['vi'] : [QD_CO.indexOf(NN) >= 0 ? NN : 'en', 'vi']).map(function (k) {
       var ten = (moi ? 'HUONG_DAN_v31_' : 'QUY_DINH_v30_') + k.toUpperCase() + '.jpg', src = 'qd/' + ten;
       return '<img loading="lazy" src="' + src + '" alt="' + e(moi ? T[k].qdTieuDe_34 : T[k].qdTieuDe) + '">' +
         '<a class="tai" href="' + src + '" download="' + ten + '">⬇ ' + e(tv('luuQD', dk)) + ' (' + k.toUpperCase() + ')</a>';
@@ -400,7 +518,7 @@
         dk.vi.map(function (s, i) { return '<p>' + e(s) + '</p><p class="dich">' + e(dich[i]) + '</p>'; }).join('');
     }
     return (NN === 'vi' ? '' : '<p class="ghi">' + e(tv('ghiNgonNgu', dk)) + '</p>' +
-        (NN === 'en' ? dk.en_tom : dk.zh_tom).map(function (s) { return '<p>' + e(s) + '</p>'; }).join('') + '<hr>') +
+        (NN === 'zh' ? dk.zh_tom : dk.en_tom).map(function (s) { return '<p>' + e(s) + '</p>'; }).join('') + '<hr>') +
       '<p><b>' + e(dk.tieu_de) + '</b></p>' + dk.vi.map(function (s) { return '<p>' + e(s) + '</p>'; }).join('');
   }
 
@@ -480,7 +598,9 @@
   var TP = {
     vi: { o: 'Chưa đánh dấu đủ 2 ô xác nhận.', nut: 'KÝ PHỤ LỤC', xong: 'ĐÃ KÝ PHỤ LỤC', mo: 'Phụ lục {dc} của hợp đồng {hd} đã ký lúc {luc}.', pdf: 'Tải phụ lục (PDF)', het: 'Mã có hiệu lực đến {gio}.' },
     en: { o: 'Please tick both boxes.', nut: 'SIGN AMENDMENT', xong: 'AMENDMENT SIGNED', mo: 'Amendment {dc} to contract {hd} was signed at {luc}.', pdf: 'Download amendment (PDF)', het: 'This code is valid until {gio}.' },
-    zh: { o: '请勾选全部2项。', nut: '签署变更附件', xong: '变更附件已签署', mo: '合同 {hd} 的变更附件 {dc} 已于 {luc} 签署。', pdf: '下载变更附件（PDF）', het: '此码有效期至 {gio}。' }
+    zh: { o: '请勾选全部2项。', nut: '签署变更附件', xong: '变更附件已签署', mo: '合同 {hd} 的变更附件 {dc} 已于 {luc} 签署。', pdf: '下载变更附件（PDF）', het: '此码有效期至 {gio}。' },
+    ja: { o: '2つの欄の両方にチェックしてください。', nut: '変更付属書に署名する', xong: '変更付属書に署名しました', mo: '契約 {hd} の変更付属書 {dc} は {luc} に署名されました。', pdf: '変更付属書をダウンロード（PDF）', het: 'このコードの有効期限は {gio} です。' },
+    ko: { o: '2개 항목에 모두 체크하세요.', nut: '변경 부속서 서명', xong: '변경 부속서에 서명했습니다', mo: '계약 {hd}의 변경 부속서 {dc}이(가) {luc}에 서명되었습니다.', pdf: '변경 부속서 다운로드(PDF)', het: '이 코드는 {gio}까지 유효합니다.' }
   };
   function tp(k) { return TP[NN][k]; }
   function p1(o) { return e(o[NN] || o.vi); }                                             // một dòng: ngôn ngữ đang chọn
@@ -582,7 +702,11 @@
     en: { td: 'Vehicle condition photos at handover', tdPL: 'Replacement vehicle — condition photos at handover', ghi: 'Taken by Party A at handover — please check them before signing. Tap a photo to enlarge.',
           luc: 'Taken at', tai: 'Loading photos…', loi: 'Photos could not be loaded — pull down to reload the page.', goc: ['Front', 'Rear', 'Left side', 'Right side', 'Dashboard · battery %', 'Close-up'] },
     zh: { td: '交车时车辆状况照片', tdPL: '更换车辆交车时状况照片', ghi: '甲方交车时拍摄——签署前请仔细查看。点击照片可放大。',
-          luc: '拍摄时间', tai: '正在加载照片…', loi: '照片加载失败——请下拉刷新页面。', goc: ['正前方', '正后方', '左侧', '右侧', '仪表 · 电量%', '近景'] }
+          luc: '拍摄时间', tai: '正在加载照片…', loi: '照片加载失败——请下拉刷新页面。', goc: ['正前方', '正后方', '左侧', '右侧', '仪表 · 电量%', '近景'] },
+    ja: { td: '引渡し時の車両状態の写真', tdPL: '交換車両 — 引渡し時の状態写真', ghi: '引渡し時に貸主が撮影 — 署名前によく確認してください。写真をタップすると拡大します。',
+          luc: '撮影時刻', tai: '写真を読み込み中…', loi: '写真を読み込めませんでした — 下に引いてページを再読み込みしてください。', goc: ['正面', '背面', '左側面', '右側面', 'メーター・残量%', '接写'] },
+    ko: { td: '인도 시 차량 상태 사진', tdPL: '교체 차량 — 인도 시 상태 사진', ghi: '인도 시 임대인이 촬영 — 서명 전에 꼭 확인하세요. 사진을 누르면 확대됩니다.',
+          luc: '촬영 시각', tai: '사진 불러오는 중…', loi: '사진을 불러오지 못했습니다 — 아래로 당겨 페이지를 새로고침하세요.', goc: ['정면', '후면', '좌측면', '우측면', '계기판 · 잔량%', '근접 촬영'] }
   };
   var ANH_NHO = null, ANH_DANG = false, ANH_LOI = false;
   function ta(k) { return (TA[NN] || TA.vi)[k]; }
