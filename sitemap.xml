@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://anviet-mongcai.github.io/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/zh/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/"/>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/ja/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/ko/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/"/>
@@ -52,7 +52,53 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/cung-duong/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anviet-mongcai.github.io/ja/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anviet-mongcai.github.io/ko/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anviet-mongcai.github.io/cung-duong/"/>
+  </url>
+  <url>
+    <loc>https://anviet-mongcai.github.io/en/cung-duong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anviet-mongcai.github.io/ja/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anviet-mongcai.github.io/ko/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anviet-mongcai.github.io/cung-duong/"/>
+  </url>
+  <url>
+    <loc>https://anviet-mongcai.github.io/zh/cung-duong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anviet-mongcai.github.io/ja/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anviet-mongcai.github.io/ko/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anviet-mongcai.github.io/cung-duong/"/>
+  </url>
+  <url>
+    <loc>https://anviet-mongcai.github.io/ja/cung-duong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anviet-mongcai.github.io/ja/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anviet-mongcai.github.io/ko/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anviet-mongcai.github.io/cung-duong/"/>
+  </url>
+  <url>
+    <loc>https://anviet-mongcai.github.io/ko/cung-duong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anviet-mongcai.github.io/ja/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anviet-mongcai.github.io/ko/cung-duong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anviet-mongcai.github.io/cung-duong/"/>
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/thue-xe-may-tra-co/</loc>
@@ -66,7 +112,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/en/tra-co/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/thue-xe-may-tra-co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/tra-co/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/tra-co/"/>
@@ -76,7 +122,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/zh/tra-co/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/thue-xe-may-tra-co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/tra-co/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/tra-co/"/>
@@ -86,7 +132,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/ja/tra-co/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/thue-xe-may-tra-co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/tra-co/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/tra-co/"/>
@@ -96,7 +142,7 @@
   </url>
   <url>
     <loc>https://anviet-mongcai.github.io/ko/tra-co/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://anviet-mongcai.github.io/thue-xe-may-tra-co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anviet-mongcai.github.io/en/tra-co/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anviet-mongcai.github.io/zh/tra-co/"/>
