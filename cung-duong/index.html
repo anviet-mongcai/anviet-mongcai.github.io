@@ -120,7 +120,108 @@ footer nav a{margin-right:12px}
 .area{font-size:16px;margin:14px 0 8px;color:var(--muted)}.eats .g{font-size:13px;color:var(--muted)}
 .flt{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.flt button{font:inherit;font-size:14px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.flt button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}.eats .h{font-size:13px;color:var(--muted)}.b{font-style:normal;font-size:12px;font-weight:700;border-radius:6px;padding:0 6px;margin-right:4px;background:var(--line);color:var(--ink)}.b-dem{background:var(--teal);color:#fff}.b-sang{background:var(--sun);color:#1d2b2f}
 .back{display:inline-block;margin:0 0 10px;font-size:15px}
+/* ==== thiết kế 12/2026 (QĐ-D485–D490) ==== */
+.top,main,footer{max-width:980px}
+.hero{position:relative;overflow:hidden;padding:0;display:grid;box-shadow:0 10px 30px -18px rgba(19,38,44,.55)}
+.hero-text{padding:22px 20px 22px}
+.hero-img{margin:0;order:-1;aspect-ratio:16/10;background:#1c4f52}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 72%;display:block}
+@media (min-width:760px){.hero{grid-template-columns:1.08fr .92fr;align-items:stretch}.hero-img{order:0;aspect-ratio:auto;min-height:100%}.hero-text{padding:34px 32px 28px}}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.badge{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:14px;font-weight:600;text-decoration:none;line-height:1.2}
+.badge .st{color:#ffd54a;letter-spacing:1px}
+.badge.from{background:#fff;color:#13262c;border-color:#fff}
+.badge.from b{color:#1d6870}
+.block{box-shadow:0 1px 2px rgba(19,38,44,.06)}
+h2{letter-spacing:-.01em}
+.hero h1{text-wrap:balance}
+.pic{margin:0 0 14px;border-radius:14px;overflow:hidden;background:var(--line)}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.pic.wide img{aspect-ratio:16/9}
+.pic figcaption{font-size:13px;color:var(--muted);padding:6px 2px 0;background:var(--card)}
+.model{padding:0!important;overflow:hidden;display:flex;flex-direction:column}
+.model img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.model h3,.model p{padding:0 16px}
+.model h3{margin-top:14px!important}
+.model p{padding-bottom:16px!important}
+.price{font-size:17px}
+.price td{color:var(--link)}
+.price tbody th{white-space:nowrap}
+@media (max-width:420px){.price th,.price td{padding:12px 6px}.price{font-size:16px}}
+@media (min-width:760px){.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.two .pic{margin:0}}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 2px;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0!important;font-size:16px;line-height:1.4}
+.faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--link);font-weight:700;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 2px 16px!important;color:var(--ink)}
+@media (prefers-color-scheme:dark){.badge.from{background:#e6eeec}.pic figcaption{background:transparent}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://anviet-mongcai.github.io/cung-duong/#page",
+   "url": "https://anviet-mongcai.github.io/cung-duong/",
+   "name": "Cung đường xe điện Móng Cái",
+   "description": "Bốn cung đường đi xe máy điện ở Móng Cái trên Google Maps: phố và cửa khẩu Bắc Luân, biển Trà Cổ – Mũi Sa Vĩ, Móng Cái về đêm, kèm quán ăn. Nhận xe 16 Vạn Ninh.",
+   "inLanguage": "vi",
+   "about": {
+    "@id": "https://anviet-mongcai.github.io/#anviet"
+   },
+   "primaryImageOfPage": "https://anviet-mongcai.github.io/img/tra-co-1080.webp"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Trang chủ",
+     "item": "https://anviet-mongcai.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cung đường xe điện Móng Cái",
+     "item": "https://anviet-mongcai.github.io/cung-duong/"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Cung đường xe điện Móng Cái",
+   "numberOfItems": 4,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Cung 1 · Phố & Biên giới"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cung 2 · Biển Trà Cổ – Sa Vĩ"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cung 3 · Trọn Móng Cái"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cung 4 · Móng Cái về đêm"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Bỏ qua, tới nội dung</a>
@@ -131,9 +232,12 @@ footer nav a{margin-right:12px}
 <main id="main">
 <a class="back" href="/">← Trang chính</a>
 <section class="hero">
+<div class="hero-text">
 <h1>Cung đường xe điện Móng Cái</h1>
 <p class="lead">Bốn cung gợi ý, vẽ theo đường đi của Google Maps. Bấm từng điểm trên bản đồ để xem địa chỉ, ảnh và đánh giá trên Google.</p>
 <div class="cta"><a class="btn primary" href="https://zalo.me/0399529221">Nhắn Zalo đặt xe</a><a class="btn ghost" href="tel:+84399529221">Gọi 0399 529 221</a></div>
+</div>
+<figure class="hero-img"><img src="/img/tra-co-600.webp" srcset="/img/tra-co-600.webp 600w, /img/tra-co-1080.webp 1080w" sizes="(min-width:760px) 440px, 100vw" width="600" height="600" alt="Xe máy điện VinFast Evo Grand Lite của An Việt trên đường biển Trà Cổ lúc hoàng hôn" fetchpriority="high" decoding="async"></figure>
 </section>
 <section class="block" aria-labelledby="h-map"><h2 id="h-map">Bản đồ</h2>
 <div class="map"><iframe src="https://www.google.com/maps/d/embed?mid=1YaAwpvLuAb7BH6o5w1QJsOBcVka9AxU&amp;ehbc=2E312F" title="Bản đồ Google: cung đường xe điện Móng Cái" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
