@@ -219,7 +219,7 @@
     $('wechat').textContent = t('wechat'); $('themAnh').textContent = t('themAnh');
     $('viTri').textContent = t('viTri'); $('gui').textContent = S.dang ? t('dangGui') : t('gui');
     $('loai').innerHTML = Object.keys(t('L')).map(function (k) { return '<button type="button" data-l="' + k + '" aria-pressed="' + (S.loai === k) + '">' + t('L')[k] + '</button>'; }).join('');
-    var f = '../ky/qd/HUONG_DAN_v31_' + (['ja', 'ko'].indexOf(NN) >= 0 ? 'EN' : NN.toUpperCase()) + '.jpg';   // v1.1 · 30/11/2026: ảnh JA/KO chưa có → EN
+    var f = '../ky/qd/HUONG_DAN_v31_' + NN.toUpperCase() + '.jpg';   // v1.2 · 30/11/2026: đủ ảnh VI/EN/ZH/JA/KO
     $('anhHD').src = f; $('anhHD').alt = t('hdTieuDe'); $('luuHD').href = f; $('luuHD').textContent = t('luu');
     if (S.vt) $('vtChu').textContent = t('vtOk');
   }

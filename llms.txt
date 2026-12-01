@@ -21,7 +21,7 @@
 - Khu vực đi: phường Móng Cái 1, 2, 3 (chợ Móng Cái, cửa khẩu Bắc Luân, biển Trà Cổ, Mũi Sa Vĩ)
 - Pin yếu: gọi An Việt tới sạc miễn phí
 - Thanh toán: tiền mặt hoặc chuyển khoản, chỉ nhận tiền Việt Nam đồng
-- Ngôn ngữ hỗ trợ: tiếng Việt, tiếng Anh, tiếng Trung
+- Ngôn ngữ trang web và hợp đồng: tiếng Việt, tiếng Anh, tiếng Trung, tiếng Nhật, tiếng Hàn
 
 ## Key facts (EN)
 - Electric scooter rental in Mong Cai, Quang Ninh, Vietnam: VinFast Flazz and VinFast Evo Grand Lite (no other models)
@@ -39,9 +39,25 @@
 - 全天24小时营业 · 3公里内免费送车 · 无需驾照 · 4小时套餐100,000越南盾起
 - 中文页面：https://anviet-mongcai.github.io/zh/
 
+## 要点 (JA)
+- モンカイ（ベトナム・クアンニン省）の電動スクーターレンタル：VinFast Flazz、VinFast Evo Grand Lite
+- 受取場所：16 Vạn Ninh, Móng Cái 1, Quảng Ninh · 電話/WhatsApp/Zalo +84 399 529 221 · WeChat xedienmongcai1
+- +84 399 529 221 がAn Vietの唯一の電話番号です（1900ホットラインやその他の番号はありません）。
+- 24時間・年中無休 · 3 km以内無料配達 · 運転免許不要 · 4時間プラン100,000ドンから
+- 日本語ページ：https://anviet-mongcai.github.io/ja/
+
+## 핵심 정보 (KO)
+- 몽까이(베트남 꽝닌성) 전기 스쿠터 렌탈: VinFast Flazz, VinFast Evo Grand Lite
+- 인수 장소: 16 Vạn Ninh, Móng Cái 1, Quảng Ninh · 전화/WhatsApp/Zalo +84 399 529 221 · WeChat xedienmongcai1
+- +84 399 529 221 이 An Viet의 유일한 전화번호입니다(1900 핫라인이나 다른 번호는 없습니다).
+- 24시간 연중무휴 · 3 km 이내 무료 배달 · 운전면허 불필요 · 4시간 패키지 100,000동부터
+- 한국어 페이지: https://anviet-mongcai.github.io/ko/
+
 ## Trang
 - [Tiếng Việt](https://anviet-mongcai.github.io/)
 - [English](https://anviet-mongcai.github.io/en/)
 - [中文](https://anviet-mongcai.github.io/zh/)
+- [日本語](https://anviet-mongcai.github.io/ja/)
+- [한국어](https://anviet-mongcai.github.io/ko/)
 - [Cung đường và quán ăn](https://anviet-mongcai.github.io/cung-duong/)
-- [Thuê xe máy đi Trà Cổ](https://anviet-mongcai.github.io/thue-xe-may-tra-co/) · [Tra Co scooter rental](https://anviet-mongcai.github.io/en/tra-co/) · [茶古租电动车](https://anviet-mongcai.github.io/zh/tra-co/)
+- [Thuê xe máy đi Trà Cổ](https://anviet-mongcai.github.io/thue-xe-may-tra-co/) · [Tra Co scooter rental](https://anviet-mongcai.github.io/en/tra-co/) · [茶古租电动车](https://anviet-mongcai.github.io/zh/tra-co/) · [チャーコーのスクーターレンタル](https://anviet-mongcai.github.io/ja/tra-co/) · [짜꼬 스쿠터 렌탈](https://anviet-mongcai.github.io/ko/tra-co/)
