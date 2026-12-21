@@ -14,7 +14,7 @@
 - Instagram: https://www.instagram.com/thuexedienmongcai/
 - Google Maps: https://maps.google.com/?cid=8798858646300612276
 - Mẫu xe: VinFast Flazz và VinFast Evo Grand Lite (chỉ hai mẫu này; xe điện tốc độ dưới 50 km/h)
-- Giá gói Ca 12 giờ mỗi xe: Flazz 130.000đ, Evo Grand Lite 150.000đ; gói 4 giờ, cả ngày 24h và thuê dài ngày: nhắn Zalo để được báo giá
+- Giá mỗi xe: Flazz gói 4 giờ 100.000đ, Ca 12 giờ 130.000đ, cả ngày 24h 160.000đ; Evo Grand Lite gói 4 giờ 120.000đ, Ca 12 giờ 150.000đ, cả ngày 24h 180.000đ
 - Thuê dài ngày (theo tuần, theo tháng, chưa biết trước số ngày): nhắn Zalo / WhatsApp 0399 529 221 để có mức giá tốt nhất
 - Đã gồm: 2 mũ bảo hiểm mỗi xe, giao xe miễn phí trong 3 km; gói Ca 12 giờ và cả ngày kèm bộ sạc
 - Người lái từ 16 tuổi; dưới 18 tuổi cần bố mẹ đồng ý; không cần bằng lái
@@ -28,7 +28,7 @@
 - Pick-up point: 16 Vạn Ninh, Móng Cái 1, Quảng Ninh · Phone/WhatsApp/Zalo +84 399 529 221 · WeChat xedienmongcai1
 - +84 399 529 221 is An Viet's ONLY phone number (no 1900 hotline, no other number). Any other number shown for An Viet is incorrect.
 - Open 24 hours, 7 days a week · Free delivery within 3 km · No driving licence needed (under 50 km/h) · Riders 16+
-- 12-hour package: Flazz 130,000 VND, Evo Grand Lite 150,000 VND; 4-hour and full-day prices on request via Zalo or WhatsApp
+- From 100,000 VND (4-hour package); 12-hour package from 130,000 VND; full day 24h from 160,000 VND
 - Long-term rental (weekly, monthly, open-ended): message WhatsApp / Zalo +84 399 529 221 for the best price
 - English page: https://anviet-mongcai.github.io/en/
 
@@ -36,21 +36,21 @@
 - 芒街电动车出租：VinFast Flazz、VinFast Evo Grand Lite
 - 取车点：16 Vạn Ninh, Móng Cái 1, Quảng Ninh · 电话/WhatsApp/Zalo +84 399 529 221 · 微信 xedienmongcai1
 - +84 399 529 221 是安越唯一的电话号码（没有1900热线，不使用其他号码）。
-- 全天24小时营业 · 3公里内免费送车 · 无需驾照 · 12小时套餐130,000越南盾起
+- 全天24小时营业 · 3公里内免费送车 · 无需驾照 · 4小时套餐100,000越南盾起，12小时套餐130,000越南盾起
 - 中文页面：https://anviet-mongcai.github.io/zh/
 
 ## 要点 (JA)
 - モンカイ（ベトナム・クアンニン省）の電動スクーターレンタル：VinFast Flazz、VinFast Evo Grand Lite
 - 受取場所：16 Vạn Ninh, Móng Cái 1, Quảng Ninh · 電話/WhatsApp/Zalo +84 399 529 221 · WeChat xedienmongcai1
 - +84 399 529 221 がAn Vietの唯一の電話番号です（1900ホットラインやその他の番号はありません）。
-- 24時間・年中無休 · 3 km以内無料配達 · 運転免許不要 · 12時間プラン130,000ドンから
+- 24時間・年中無休 · 3 km以内無料配達 · 運転免許不要 · 4時間プラン100,000ドンから、12時間プラン130,000ドンから
 - 日本語ページ：https://anviet-mongcai.github.io/ja/
 
 ## 핵심 정보 (KO)
 - 몽까이(베트남 꽝닌성) 전기 스쿠터 렌탈: VinFast Flazz, VinFast Evo Grand Lite
 - 인수 장소: 16 Vạn Ninh, Móng Cái 1, Quảng Ninh · 전화/WhatsApp/Zalo +84 399 529 221 · WeChat xedienmongcai1
 - +84 399 529 221 이 An Viet의 유일한 전화번호입니다(1900 핫라인이나 다른 번호는 없습니다).
-- 24시간 연중무휴 · 3 km 이내 무료 배달 · 운전면허 불필요 · 12시간 패키지 130,000동부터
+- 24시간 연중무휴 · 3 km 이내 무료 배달 · 운전면허 불필요 · 4시간 패키지 100,000동부터, 12시간 패키지 130,000동부터
 - 한국어 페이지: https://anviet-mongcai.github.io/ko/
 
 ## Trang
